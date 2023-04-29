@@ -47,3 +47,5 @@ systemctl enable nvidia-hibernate.service
 ```
 
 Do not enable `nvidia-resume.service`
+
+## Kernel Parameter for PAT table
