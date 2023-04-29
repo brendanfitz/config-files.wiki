@@ -9,13 +9,13 @@
 
 ```pacman -S nvidia nvidia-utils nvtop ```
 
-Remove `kms` from the `HOOKS` array in `/etc/mkinitcpio.conf`.
-
 Regenerate the initramfs by running:
 
 ```mkinitcpio -P```
 
 ## DRM kernel mode setting
+
+Remove `kms` from the `HOOKS` array in `/etc/mkinitcpio.conf`.
 
 Open the file `/etc/mkinitcpio.conf`.
 
@@ -25,7 +25,19 @@ Find the line:
 
 and update it to include
 
-```MODULES=()```
+```MODULES=(nvidia nvidia_modeset nvidia_uvm nvidia_drm)```
+
+Open the file `/etc/default/grub` and update the line
+
+```GRUB_CMDLINE_LINUX=""```
+
+to include
+
+```GRUB_CMDLINE_LINUX="nvidia-drm.modeset=1"```
+
+Run 
+
+```grub-mkconfig -o /boot/grub/grub.cfg```
 
 After reboot, check the driver is running in modesettings mode by running
 
