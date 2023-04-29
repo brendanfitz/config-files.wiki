@@ -21,14 +21,11 @@ Open the file `/etc/mkinitcpio.conf`.
 
 Find the line:
 
-MODULES=()
+```MODULES=()```
 
 and update it to include
 
-MODULES=()
-
-```  138  systemctl enable nvidia-suspend.service
-  139  systemctl enable nvidia-hibernate.service
+```MODULES=()```
 
 After reboot, check the driver is running in modesettings mode by running
 
