@@ -1,6 +1,6 @@
 I :heart: Rofi. A great trick for adding custom application is to create a `*.desktop` file.
 
-All desktop files are kept in `usr/share/applications`.
+All desktop files are kept in `~/.local/share/applications/` or `usr/share/applications`.
 
 You can any `*.desktop` there to create a new file that will appear in Rofi's `drun` launcher mode.
 
