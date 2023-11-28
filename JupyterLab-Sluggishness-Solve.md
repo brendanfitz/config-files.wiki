@@ -1,1 +1,1 @@
-Enable `WebGL Developer Extensions` in Chrome by going to the [flags section](chrome://flags/)
+Enable `WebGL Developer Extensions` in Chrome by going to `chrome://flags/`
