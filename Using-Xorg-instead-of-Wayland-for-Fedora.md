@@ -1,0 +1,1 @@
+See [this link](https://docs.fedoraproject.org/en-US/quick-docs/configuring-xorg-as-default-gnome-session/)
