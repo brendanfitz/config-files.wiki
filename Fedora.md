@@ -29,3 +29,7 @@ DefaultSession=gnome-xorg.desktop
 Then reboot and you're all set!
 
 See [this link](https://docs.fedoraproject.org/en-US/quick-docs/configuring-xorg-as-default-gnome-session/)
+
+# Allow Wake from USB
+
+Trying [this link](https://www.makeuseof.com/wake-your-linux-pc-from-suspend-using-usb-devices/) out rn
