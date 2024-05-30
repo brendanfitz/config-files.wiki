@@ -30,6 +30,25 @@ Then reboot and you're all set!
 
 See [this link](https://docs.fedoraproject.org/en-US/quick-docs/configuring-xorg-as-default-gnome-session/)
 
+# Creating a Desktop File
+
+I :heart: Rofi. A great trick for adding custom application is to create a `*.desktop` file.
+
+All desktop files are kept in `~/.local/share/applications/` or `usr/share/applications`.
+
+You can any `*.desktop` there to create a new file that will appear in Rofi's `drun` launcher mode.
+
+Here is an example of one I used to create jupyter notebook program.
+
+```ini
+[Desktop Entry]
+Name=Jupyter Notebook
+Type=Application
+Icon=/home/brendan/.jupyter/jupyter-icon.svg
+Exec=/home/brendan/anaconda3/bin/jupyter notebook %U
+Terminal=False
+```
+
 # Allow Wake from USB
 
 Trying [this link](https://www.makeuseof.com/wake-your-linux-pc-from-suspend-using-usb-devices/) out rn
