@@ -1,5 +1,5 @@
 # Sluggishness Solve
-Change to x11
+Change Fedora to use x11 instead of Wayland
 
 
 # Changing Shell to zsh
