@@ -53,7 +53,7 @@ Terminal=False
 
 Trying [this link](https://www.makeuseof.com/wake-your-linux-pc-from-suspend-using-usb-devices/) out rn
 
-# Running OpenRGB profile on startup
+# Running OpenRGB profile on startup - THIS FAILED!
 
 [Resource Link](https://stackoverflow.com/questions/8247706/start-script-when-gnome-starts-up)
 
@@ -80,3 +80,10 @@ Terminal=false
 Type=Application
 X-GNOME-Autostart-enabled=true
 ```
+# Filtering Files in Nautilus
+
+Hit `Ctrl + S` and pop up box comes up.
+
+To filter out annoying GoPro files enter `*.LRV, *.THM` and they'll all be selected.
+
+[Reference](https://askubuntu.com/questions/503941/nautilus-how-filter-every-files-by-extension)
