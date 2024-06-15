@@ -52,3 +52,31 @@ Terminal=False
 # Allow Wake from USB
 
 Trying [this link](https://www.makeuseof.com/wake-your-linux-pc-from-suspend-using-usb-devices/) out rn
+
+# Running OpenRGB profile on startup
+
+[Resource Link](https://stackoverflow.com/questions/8247706/start-script-when-gnome-starts-up)
+
+Start OpenRGB in sudo mode. This ensures it has access to all the lighty stuff. I haven't figured out how to do that locally.
+
+```bash
+sudo openrgb
+```
+Open the following file:
+
+```bash
+sudo vim /etc/xdg/autostart/open_rgb_blue_fans.desktop
+```
+
+Add the following desktop configuration to the file:
+
+```ini
+[Desktop Entry]
+Name=OpenRGBBlueFans
+GenericName=OpenRGB Light Blue Fans
+Comment=Turns case fans and strip blue
+Exec=openrgb -p /root/.config/OpenRGB/light_blue_big_fans.orp
+Terminal=false
+Type=Application
+X-GNOME-Autostart-enabled=true
+```
